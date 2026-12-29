@@ -14,7 +14,7 @@ const larga = new Intl.DateTimeFormat('es-AR', {
 }).format(fiesta);
 $$('.fecha-larga').forEach(el => el.textContent = larga.charAt(0).toUpperCase() + larga.slice(1));
 
-$$('.dia').forEach(el => el.textContent = new Intl.DateTimeFormat('es-AR', { day: '2-digit', month: 'long', year: 'numeric', timeZone: CONFIG.zona }).format(fiesta).replace(/\p{L}/u, c => c.toUpperCase()));
+$$('.dia').forEach(el => el.textContent = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: CONFIG.zona }).format(fiesta).replace(/de (\p{L})/u, (x, c) => 'de ' + c.toUpperCase()));
 
 // Imágenes: busca img/<nombre>.png, .jpg, .jpeg o .webp
 if (CONFIG.mostrarGuias) document.body.classList.add('guias');
