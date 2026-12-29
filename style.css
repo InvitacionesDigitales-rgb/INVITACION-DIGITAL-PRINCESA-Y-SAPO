@@ -125,3 +125,10 @@ body.guias .hueco:not(.lista)::after{content:attr(data-ruta);position:absolute;i
 @keyframes girar{to{rotate:360deg}}
 @keyframes entrar{from{opacity:0;transform:translateY(40px) scale(.94)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== MIS AJUSTES ===== */
+.oro{padding:.1em .4em}              /* letras cortadas */
+.quince{line-height:1.15}            /* corona de Mis 15 años */
+#confirmar .fecha-larga{display:none} /* quita la fecha pequeña */
+.hora{font-size:2.6rem;font-variant-numeric:lining-nums} /* números */
+.hora small{font-size:1.2rem}        /* hs */
