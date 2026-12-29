@@ -84,3 +84,6 @@ const ojo = new IntersectionObserver(es => es.forEach(e => {
 }), { threshold: 0.12 });
 $$('.revela').forEach(el => ojo.observe(el));
 $('#abrir').addEventListener('click', () => $$('.revela').forEach(el => { ojo.unobserve(el); ojo.observe(el); }));
+
+// "hs" más pequeño que los números
+$$('.hora').forEach(el => el.innerHTML = el.textContent.replace(/\s*hs\.?$/i, ' <small>hs</small>'));
