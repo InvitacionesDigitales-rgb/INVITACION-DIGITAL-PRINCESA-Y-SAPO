@@ -20,15 +20,15 @@ $$('.dia').forEach(el => el.textContent = new Intl.DateTimeFormat('es-AR', { day
 if (CONFIG.mostrarGuias) document.body.classList.add('guias');
 $$('[data-img]').forEach(hueco => {
   const base = hueco.dataset.img;
-  const ext = ['png', 'jpg', 'jpeg', 'webp'];
-  hueco.dataset.ruta = `img/${base}.png`;
+  const ext = ['png', 'jpg', 'jpeg', 'webp', 'PNG', 'JPG', 'JPEG'];
+  hueco.dataset.ruta = `${base}.png`;
   (function probar(i) {
     if (i >= ext.length) return;
     const img = new Image();
     img.alt = '';
     img.onload = () => { hueco.replaceChildren(img); hueco.classList.add('lista'); };
     img.onerror = () => probar(i + 1);
-    img.src = `img/${base}.${ext[i]}`;
+    img.src = `${base}.${ext[i]}`;
   })(0);
 });
 

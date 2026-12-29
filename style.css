@@ -1,7 +1,7 @@
-@font-face{font-family:Vibes;src:url(../fonts/great-vibes.woff2);font-display:swap}
-@font-face{font-family:Corm;src:url(../fonts/cormorant-500-normal.woff2);font-weight:500}
-@font-face{font-family:Corm;src:url(../fonts/cormorant-700-normal.woff2);font-weight:700}
-@font-face{font-family:Corm;src:url(../fonts/cormorant-500-italic.woff2);font-style:italic}
+@font-face{font-family:Vibes;src:url(great-vibes.woff2);font-display:swap}
+@font-face{font-family:Corm;src:url(cormorant-500-normal.woff2);font-weight:500}
+@font-face{font-family:Corm;src:url(cormorant-700-normal.woff2);font-weight:700}
+@font-face{font-family:Corm;src:url(cormorant-500-italic.woff2);font-style:italic}
 :root{--fondo:#e4eecb;--claro:#fbfdf3;--verde:#6f8a45;--oliva:#9db36b;--tinta:#47592f}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font:500 19px/1.4 Corm,Georgia,serif;color:var(--tinta);text-align:center;overflow-x:hidden;
@@ -98,8 +98,8 @@ body.guias .hueco:not(.lista)::after{content:attr(data-ruta);position:absolute;i
 /* Ambiente: hojas, pétalos, brillos, luciérnagas y mariposas */
 #ambiente{position:fixed;inset:0;z-index:25;pointer-events:none;overflow:hidden}
 #ambiente i{position:absolute;left:var(--x);top:var(--y);scale:var(--k);animation-delay:var(--r);animation-iteration-count:infinite;animation-duration:var(--t)}
-#ambiente .hoja,#ambiente .petalo{top:-40px;width:24px;height:14px;background:url(../deco/hoja.svg) center/contain no-repeat;animation-name:caer;animation-timing-function:linear;opacity:.85}
-#ambiente .petalo{width:18px;background-image:url(../deco/petalo.svg)}
+#ambiente .hoja,#ambiente .petalo{top:-40px;width:24px;height:14px;background:url(hoja.svg) center/contain no-repeat;animation-name:caer;animation-timing-function:linear;opacity:.85}
+#ambiente .petalo{width:18px;background-image:url(petalo.svg)}
 #ambiente .brillo{width:13px;height:13px;background:radial-gradient(#fff,#f3cf55 60%,#c99b32);animation-name:titilar;animation-duration:calc(var(--t)/4);
   clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
 #ambiente .luz{width:6px;height:6px;border-radius:50%;background:#fffbd0;box-shadow:0 0 10px 4px #f4d64e;animation-name:vagar}
