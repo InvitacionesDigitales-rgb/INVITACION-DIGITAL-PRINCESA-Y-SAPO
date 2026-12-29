@@ -132,3 +132,7 @@ body.guias .hueco:not(.lista)::after{content:attr(data-ruta);position:absolute;i
 #confirmar .fecha-larga{display:none} /* quita la fecha pequeña */
 .hora{font-size:2.6rem;font-variant-numeric:lining-nums} /* números */
 .hora small{font-size:1.2rem}        /* hs */
+
+/* ramas sin puntas cortadas */
+.ramo{width:min(65vw,290px)}
+.caja .ramo{width:132px}
