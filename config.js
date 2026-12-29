@@ -10,9 +10,8 @@ const CONFIG = {
   frase: "Guardo con cariño mi niñez y hoy comienzo una nueva etapa. ¡Quiero vivirla contigo!",
   padres: "Amanda y Ruben",
   padrinos: "Marta y Juan",
-  ceremonia: { hora: "19:00 hs", lugar: "IGLESIA SAN JOSE", direccion: "N°255, Gualay Rey", mapa: "https://maps.google.com" },
-  fiesta:    { hora: "21:00 hs", lugar: "SALÓN FLEX MAGIC", direccion: "N°144, Condado de Randall
-", mapa: "https://maps.app.goo.gl/duZQF2UDiGTJcDRu5" },
+  ceremonia: { hora: "19:00 hs", lugar: "IGLESIA SAN JOSE", direccion: "N°255, Gualay Rey", mapa: "https://maps.google.com" }, 
+  fiesta:    { hora: "21:00 hs", lugar: "SALÓN FLEX MAGIC", direccion: "N°144, Condado de Randall", mapa: "https://maps.app.goo.gl/duZQF2UDiGTJcDRu5" },
   vestimenta: "Formal",
   aviso: "El color verde está reservado para la quinceañera.",
   regalos: "Tu presencia es mi mejor regalo. Si quieres obsequiarme algo, habrá un buzón de sobres.",
