@@ -89,7 +89,7 @@ body.guias .hueco:not(.lista)::after{content:attr(data-ruta);position:absolute;i
 .c-rana{left:-6px;bottom:0}
 .c-princesa{right:-34px;bottom:-20px;width:170px;height:220px}
 .sobre-caja{top:-80px;left:calc(50% - 60px);width:120px;height:140px}
-.cocodrilo{right:-4px;top:40%}
+.cocodrilo{right:-4px;top:47%}
 
 #tocar{width:62px;height:62px;border-radius:50%;background:var(--verde);color:#fff;font-size:1.4rem;box-shadow:0 0 0 3px #e6cd7c;margin:10px;animation:latido 2s infinite}
 #sonido{position:fixed;right:14px;bottom:14px;z-index:30;width:50px;height:50px;border-radius:50%;border:2px solid #c5a044;background:var(--claro);color:var(--tinta);font-size:1.5rem;animation:girar 4s linear infinite}
