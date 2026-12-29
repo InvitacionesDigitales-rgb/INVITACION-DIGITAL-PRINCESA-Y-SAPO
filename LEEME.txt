@@ -1,0 +1,15 @@
+Las flores y ramas ya están incluidas. Aquí van solo los personajes.
+Formato recomendado: PNG con fondo transparente (también .jpg .jpeg .webp).
+Si falta un archivo, ese espacio simplemente no se muestra.
+
+princesa     -> primera pantalla, grande
+princesa2    -> junto al círculo "Mis 15 Años"
+principes    -> despedida, grande
+rana1        -> portada, abajo
+rana2        -> junto al nombre
+rana3        -> arriba de Recepción
+chef         -> arriba de Ceremonia
+cocodrilo    -> junto a la cuenta regresiva
+luciernaga   -> portada, arriba
+quinceanera  -> foto de la cumpleañera (opcional)
+whatsapp     -> logo del botón de confirmación

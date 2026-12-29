@@ -1,0 +1,127 @@
+@font-face{font-family:Vibes;src:url(../fonts/great-vibes.woff2);font-display:swap}
+@font-face{font-family:Corm;src:url(../fonts/cormorant-500-normal.woff2);font-weight:500}
+@font-face{font-family:Corm;src:url(../fonts/cormorant-700-normal.woff2);font-weight:700}
+@font-face{font-family:Corm;src:url(../fonts/cormorant-500-italic.woff2);font-style:italic}
+:root{--fondo:#e4eecb;--claro:#fbfdf3;--verde:#6f8a45;--oliva:#9db36b;--tinta:#47592f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:500 19px/1.4 Corm,Georgia,serif;color:var(--tinta);text-align:center;overflow-x:hidden;
+  background:linear-gradient(var(--claro),var(--fondo) 12%,var(--claro) 30%,var(--fondo) 50%,var(--claro) 72%,var(--fondo))}
+body.cerrada{overflow:hidden;height:100vh}
+[hidden]{display:none!important}
+
+/* Letras de oro con brillo */
+.oro{font-family:Vibes,cursive;font-weight:400;line-height:1.3;padding:0 .15em;
+  background:linear-gradient(105deg,#6e4a08 0%,#9a6d12 20%,#c89a2c 32%,#f3d977 39%,#b4831c 47%,#714d09 63%,#a97a17 79%,#d9b048 87%,#714d09 100%);
+  background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 1px 0 #fff8) drop-shadow(0 2px 3px #5c430f66);animation:destello 5s linear infinite}
+.nombre{font-size:clamp(3.4rem,17vw,5rem)}
+h2.oro{font-size:3rem}h3.oro{font-size:2.7rem;margin-top:12px}
+.cursiva{font-family:Vibes,cursive;font-size:2rem;color:var(--verde)}
+.sub{font-style:italic;color:var(--verde)}
+
+/* Portada */
+#portada{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(circle,#fffef6,#d3e2ae);transition:opacity 1.1s,transform 1.1s,visibility 1.1s}
+body:not(.cerrada) #portada{opacity:0;transform:scale(1.18);visibility:hidden}
+.marco{position:relative;z-index:1;width:min(82vw,350px);padding:52px 16px 26px;border-radius:200px 200px 24px 24px;
+  background:#fffef8e8;border:2px solid #c5a044;outline:1px solid #c5a044;outline-offset:8px;box-shadow:0 20px 50px #47592f40;animation:entrar 1.3s ease both}
+.sobre{letter-spacing:.26em;font-weight:700;font-size:1.15rem}
+.marco .nenufar{width:130px;margin:0 auto}
+button,.boton{font:700 1rem Corm,Georgia,serif;letter-spacing:.1em;cursor:pointer;text-transform:uppercase;border:0}
+#abrir,.boton{display:inline-block;margin-top:14px;padding:12px 28px;border-radius:40px;text-decoration:none;color:#fff;
+  background:linear-gradient(#84a053,#566f31);box-shadow:0 0 0 2px #e6cd7c,0 6px 14px #47592f55}
+#abrir{animation:latido 2s infinite}
+
+/* Ramas y flores */
+.ramo{position:absolute;width:min(52vw,230px);pointer-events:none;animation:mecer 5s ease-in-out infinite alternate}
+.si{top:-12px;left:-18px;}
+.sd{top:-12px;right:-18px;scale:-1 1;}
+.ii{bottom:-12px;left:-18px;scale:1 -1;}
+.id{bottom:-12px;right:-18px;scale:-1 -1;}
+.guirnalda{display:block;width:100%;margin:6px auto;animation:respirar 6s ease-in-out infinite}
+.nenufar{display:block;width:210px;margin:8px auto;animation:flotar 5s ease-in-out infinite}
+.nenufar.ancho{width:80%}
+
+/* Secciones */
+#invitacion{max-width:480px;margin:0 auto;overflow:hidden;padding-bottom:50px}
+.bloque{position:relative;padding:28px 26px}
+.corona{position:relative;width:min(100%,400px);aspect-ratio:1;margin:0 auto;display:grid;place-items:center}
+.corona>img{position:absolute;inset:0;width:100%;height:100%;animation:girito 7s ease-in-out infinite alternate}
+.corona>div:not(.hueco){position:relative;width:70%}
+.corona.chica{width:78%;margin-top:26px}
+.quince{font-size:2.5rem;line-height:1}.quince b{font-size:4.6rem;font-weight:400}
+.frase{font-size:2rem;margin-top:14px}
+.nombres{font-family:Vibes,cursive;font-size:2.1rem;line-height:1.25}
+.caja{position:relative;margin:70px 18px 40px;padding:80px 24px 34px;color:#fff;border-radius:18px;
+  background:linear-gradient(160deg,#a9bf77,#829a52);box-shadow:inset 0 0 0 6px #829a52,inset 0 0 0 7px #f1dc97,0 14px 30px #47592f40;text-shadow:0 1px 2px #2f3d1d66}
+.caja .ramo{width:105px}.caja .id{bottom:-14px;right:-18px}
+.caja h3{font:400 3rem/1.2 Vibes,cursive;color:#fffdf0;text-shadow:0 0 10px #fff3ad99,0 2px 3px #2f3d1d88}
+.hora{font-size:1.6rem;font-weight:700}
+.lugar{font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:1.25rem;margin:4px 0}
+.icono{width:66px;height:66px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.icono.verde{stroke:var(--verde);margin:8px}
+.vestimenta{padding-top:40px}
+.formal{letter-spacing:.3em;text-transform:uppercase;font-size:1.4rem}
+.pareja{width:170px;fill:#1f2417;margin:18px auto;display:block}
+.arco{margin:40px 16px;padding:20px 20px 30px;border-radius:220px 220px 20px 20px;background:#fdfff4;border:2px solid #c5a044;box-shadow:0 0 0 8px #cbdca5}
+.arco .guirnalda{margin-top:50px}
+#whatsapp{display:inline-block;margin:14px;border-radius:50%;color:#fff;animation:latido 1.8s infinite}
+#whatsapp .hueco{display:grid!important;place-items:center;width:100px;height:100px;border-radius:50%;background:#2a9d52;box-shadow:0 0 0 4px #e6cd7c,0 0 24px #e6cd7c;border:0!important}
+#whatsapp svg{width:52px}#whatsapp img{width:100px;height:100px;object-fit:contain}
+#whatsapp .lista{background:none}
+#whatsapp .hueco::after{display:none!important}
+.dia{font-size:clamp(2rem,10vw,2.6rem);white-space:nowrap}
+#cuenta{display:grid;grid-template-columns:repeat(4,1fr);margin:8px 0 14px;padding:14px 4px;border-radius:14px;color:#fff;background:linear-gradient(#9db36b,#748c47)}
+#cuenta b{display:block;font-size:2.1rem;font-variant-numeric:tabular-nums}
+#cuenta span{font-size:.7rem;text-transform:uppercase}
+.fecha-larga{font-weight:700;font-size:1.25rem}
+
+/* Imágenes de personajes: si falta el archivo, no se ve nada */
+.hueco{position:relative;display:none}
+.hueco.lista,body.guias .hueco{display:block}
+.hueco img{display:block;width:100%;height:100%;object-fit:contain}
+body.guias .hueco:not(.lista){border:2px dashed #b8892a;min-height:60px}
+body.guias .hueco:not(.lista)::after{content:attr(data-ruta);position:absolute;inset:0;display:grid;place-items:center;font:11px monospace;word-break:break-all;color:#6b4d10;background:#fff9}
+.grande{width:85%;height:380px;margin:12px auto}
+.personaje{width:110px;height:130px;z-index:2;pointer-events:none}
+.p-izq,.p-der,.c-rana,.c-princesa,.sobre-caja,.cocodrilo{position:absolute}
+.p-izq{left:6px;bottom:6px}.p-der{right:6px;top:10px}
+.c-rana{left:-6px;bottom:0}
+.c-princesa{right:-34px;bottom:-20px;width:170px;height:220px}
+.sobre-caja{top:-80px;left:calc(50% - 60px);width:120px;height:140px}
+.cocodrilo{right:-4px;top:40%}
+
+#tocar{width:62px;height:62px;border-radius:50%;background:var(--verde);color:#fff;font-size:1.4rem;box-shadow:0 0 0 3px #e6cd7c;margin:10px;animation:latido 2s infinite}
+#sonido{position:fixed;right:14px;bottom:14px;z-index:30;width:50px;height:50px;border-radius:50%;border:2px solid #c5a044;background:var(--claro);color:var(--tinta);font-size:1.5rem;animation:girar 4s linear infinite}
+#sonido.pausa{animation:none;opacity:.65;text-decoration:line-through}
+
+/* Ambiente: hojas, pétalos, brillos, luciérnagas y mariposas */
+#ambiente{position:fixed;inset:0;z-index:25;pointer-events:none;overflow:hidden}
+#ambiente i{position:absolute;left:var(--x);top:var(--y);scale:var(--k);animation-delay:var(--r);animation-iteration-count:infinite;animation-duration:var(--t)}
+#ambiente .hoja,#ambiente .petalo{top:-40px;width:24px;height:14px;background:url(../deco/hoja.svg) center/contain no-repeat;animation-name:caer;animation-timing-function:linear;opacity:.85}
+#ambiente .petalo{width:18px;background-image:url(../deco/petalo.svg)}
+#ambiente .brillo{width:13px;height:13px;background:radial-gradient(#fff,#f3cf55 60%,#c99b32);animation-name:titilar;animation-duration:calc(var(--t)/4);
+  clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+#ambiente .luz{width:6px;height:6px;border-radius:50%;background:#fffbd0;box-shadow:0 0 10px 4px #f4d64e;animation-name:vagar}
+#ambiente .mariposa{width:22px;height:16px;animation-name:volar;animation-duration:calc(var(--t)*2)}
+.mariposa::before,.mariposa::after{content:"";position:absolute;top:0;width:11px;height:16px;background:linear-gradient(#fff,#cfe08f);box-shadow:inset 0 0 0 1px #9aae62;animation:aletear .35s ease-in-out infinite alternate}
+.mariposa::before{left:0;border-radius:100% 20% 60% 40%;transform-origin:right}
+.mariposa::after{right:0;border-radius:20% 100% 40% 60%;transform-origin:left}
+
+.revela{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s}
+.revela.visible{opacity:1;transform:none}
+.flota{animation:flotar 4s ease-in-out infinite}.flota.lento{animation-duration:6s}
+@keyframes destello{from{background-position:100% 0}to{background-position:-150% 0}}
+@keyframes caer{to{transform:translate(70px,112vh) rotate(540deg)}}
+@keyframes titilar{0%,100%{opacity:0;transform:scale(.2)}50%{opacity:1;transform:scale(1.2) rotate(45deg)}}
+@keyframes vagar{0%,100%{opacity:.1}50%{opacity:1;transform:translate(30px,-50px)}}
+@keyframes volar{25%{transform:translate(30vw,-18vh)}50%{transform:translate(-10vw,-30vh)}75%{transform:translate(-30vw,10vh)}}
+@keyframes aletear{to{transform:scaleX(.25)}}
+@keyframes flotar{50%{translate:0 -12px}}
+@keyframes mecer{to{rotate:4deg}}
+@keyframes respirar{50%{transform:scale(1.04) rotate(.8deg)}}
+@keyframes girito{from{rotate:-4deg}to{rotate:4deg}}
+@keyframes latido{50%{transform:scale(1.07)}}
+@keyframes girar{to{rotate:360deg}}
+@keyframes entrar{from{opacity:0;transform:translateY(40px) scale(.94)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
